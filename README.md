@@ -12,6 +12,7 @@ The file `DataCoSupplyChainDataset.csv` is not included in this repository. To g
 
 The file is encoded in Latin-1.
 
+**[View the full notebook with results on nbviewer](https://nbviewer.org/github/jaureskangahSCOM/livraisons-dataco/blob/main/notebooks/deliveries_analysis.ipynb)**
 ## Contents
 
 - `notebooks/analyse_livraisons.ipynb`: full analysis, with explanations.
