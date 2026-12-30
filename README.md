@@ -12,16 +12,17 @@ The file `DataCoSupplyChainDataset.csv` is not included in this repository. To g
 
 The file is encoded in Latin-1.
 
-**[View the full notebook with results on nbviewer](https://nbviewer.org/github/jaureskangahSCOM/livraisons-dataco/blob/main/notebooks/deliveries_analysis.ipynb)**
+**[View the full notebook with results on nbviewer](https://nbviewer.org/github/jaureskangahSCOM/LateDeliveriesAnalysis/blob/main/notebooks/deliveries_analysis.ipynb)**
+
 ## Contents
 
-- `notebooks/analyse_livraisons.ipynb`: full analysis, with explanations.
+- `notebooks/deliveries_analysis.ipynb`: full analysis, with explanations.
 - `requirements.txt`: Python dependencies.
 
 ## Main results
 
 - About 57% of shipments arrive later than scheduled (canceled shipments excluded).
-- Lateness depends mainly on the shipping mode. First Class is late almost every time: the scheduled time is 1 day, the actual time is about 2.
+- Lateness depends mainly on the shipping mode. First Class is late every time: the scheduled time is 1 day, the actual time is always 2.
 - The rate is stable over time and almost identical across markets and categories.
 
 ## Data-quality warnings
@@ -33,5 +34,5 @@ The file is encoded in Latin-1.
 
 ```
 pip install -r requirements.txt
-jupyter notebook notebooks/analyse_livraisons.ipynb
+jupyter notebook notebooks/deliveries_analysis.ipynb
 ```
